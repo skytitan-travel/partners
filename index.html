@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>بوابة الشركاء والمسوقين | Sky Titan Travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+:root {
+  --bg: #110408;
+  --card: #1f0a11;
+  --card2: #2b0f18;
+  --accent: #e6bf56;
+  --accent2: #b88b26;
+  --text: #fcf8f5;
+  --muted: #ccb9c0;
+  --border: rgba(230, 191, 86, 0.24);
+  --green: #2ecc71;
+  --green-bg: rgba(46, 204, 113, 0.14);
+  --blue: #5dade2;
+  --blue-bg: rgba(93, 173, 226, 0.14);
+  --amber: #f5b041;
+  --amber-bg: rgba(245, 176, 65, 0.14);
+  --purple: #bb8fce;
+  --purple-bg: rgba(187, 143, 206, 0.14);
+  --red: #ff6b6b;
+  --red-bg: rgba(255, 107, 107, 0.14);
+  --wa: #25D366;
+  --radius: 16px;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Tajawal', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+body {
+  background-image: radial-gradient(circle at top center, rgba(230, 191, 86, 0.08) 0%, transparent 58%);
+  padding-bottom: 88px;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.hidden { display: none !important; }
+.flex { display: flex; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.flex-center { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.flex-wrap { flex-wrap: wrap; }
+.gap-8 { gap: 8px; }
+.gap-12 { gap: 12px; }
+.mt-8 { margin-top: 8px; }
+.mt-12 { margin-top: 12px; }
+.mt-16 { margin-top: 16px; }
+.mb-8 { margin-bottom: 8px; }
+.mb-12 { margin-bottom: 12px; }
+.text-muted { color: var(--muted); font-size: 0.86rem; }
+.text-accent { color: var(--accent); }
+.text-green { color: var(--green); }
+.text-red { color: var(--red); }
+.text-center { text-align: center; }
+.w-full { width: 100%; }
+
+.demo-banner {
+  background: linear-gradient(90deg, rgba(245, 176, 65, 0.22), rgba(230, 191, 86, 0.14));
+  border-bottom: 1px solid rgba(245, 176, 65, 0.45);
+  padding: 9px 14px;
+  font-size: 0.82rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 14px;
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #14070a;
+  font-weight: 900;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(230, 191, 86, 0.28);
+  letter-spacing: 0.5px;
+}
+
+.brand-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-sub {
+  font-size: 0.76rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  transition: transform 0.15s, border-color 0.2s;
+}
+.icon-btn:active { transform: scale(0.95); }
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px;
+}
+
+.prayer-bar {
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+
+.card-title {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin: 0 0 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+@media (min-width: 700px) {
+  .kpi-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.kpi-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi-label { font-size: 0.78rem; color: var(--muted); }
+.kpi-val { font-size: 1.38rem; font-weight: 900; color: var(--accent); }
+.kpi-sub { font-size: 0.74rem; color: var(--muted); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: transform 0.14s, opacity 0.18s, background 0.2s;
+  min-height: 44px;
+}
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #16080c;
+  box-shadow: 0 4px 16px rgba(230, 191, 86, 0.25);
+}
+
+.btn-dark {
+  background: var(--card2);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-wa {
+  background: var(--wa);
+  color: #06210f;
+  font-weight: 800;
+}
+
+.btn-danger {
+  background: var(--red-bg);
+  border-color: rgba(255, 107, 107, 0.35);
+  color: var(--red);
+}
+
+.btn-sm {
+  padding: 7px 11px;
+  font-size: 0.8rem;
+  min-height: 36px;
+  border-radius: 10px;
+}
+
+.btn-google {
+  background: #ffffff;
+  color: #1f1f1f;
+  border: 1px solid #dadce0;
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 13px 20px;
+  border-radius: 14px;
+  width: 100%;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.22);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 11px;
+}
+
+@media (min-width: 640px) {
+  .form-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.input, select.input, textarea.input {
+  width: 100%;
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 11px 12px;
+  font-size: 0.92rem;
+  color: var(--text);
+  outline: none;
+  min-height: 44px;
+}
+
+.input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(230, 191, 86, 0.16);
+}
+
+textarea.input {
+  min-height: 82px;
+  resize: vertical;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-new { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(245,176,65,0.35); }
+.badge-sent { background: var(--blue-bg); color: var(--blue); border: 1px solid rgba(93,173,226,0.35); }
+.badge-progress { background: var(--purple-bg); color: var(--purple); border: 1px solid rgba(187,143,206,0.35); }
+.badge-done { background: var(--green-bg); color: var(--green); border: 1px solid rgba(46,204,113,0.35); }
+.badge-cancel { background: var(--red-bg); color: var(--red); border: 1px solid rgba(255,107,107,0.35); }
+.badge-gold { background: rgba(230,191,86,0.16); color: var(--accent); border: 1px solid var(--border); }
+
+.pills-row {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  scrollbar-width: none;
+}
+.pills-row::-webkit-scrollbar { display: none; }
+
+.pill {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.pill.active {
+  background: var(--accent);
+  color: #16080c;
+  border-color: var(--accent);
+}
+
+.switch-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+.switch {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 999px;
+  transition: background 0.2s;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s;
+}
+.switch.on {
+  background: var(--green);
+  border-color: var(--green);
+}
+.switch.on::after {
+  transform: translateX(-22px);
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 70;
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 95%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-around;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+}
+
+.nav-item {
+  position: relative;
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 5px 2px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 700;
+  transition: color 0.15s, background 0.15s;
+}
+.nav-item .nav-ic { font-size: 1.25rem; line-height: 1.1; }
+.nav-item.active {
+  color: var(--accent);
+  background: rgba(230, 191, 86, 0.12);
+}
+
+.nav-badge {
+  position: absolute;
+  top: 2px;
+  left: 50%;
+  transform: translateX(8px);
+  background: var(--red);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: var(--bg);
+  background-image: radial-gradient(circle at top, rgba(230, 191, 86, 0.16), transparent 68%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 410px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 26px 22px;
+  text-align: center;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55);
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+}
+
+@media (min-width: 640px) {
+  .modal-backdrop { align-items: center; }
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 540px;
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+
+.toast {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-100px);
+  z-index: 300;
+  background: var(--card2);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  padding: 11px 18px;
+  border-radius: 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.45);
+  transition: transform 0.25s ease;
+  max-width: 92vw;
+  text-align: center;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+.social-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.social-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 12px;
+  background: var(--card2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.83rem;
+  font-weight: 700;
+  transition: transform 0.14s, border-color 0.2s;
+}
+.social-chip:hover { border-color: var(--accent); }
+.social-chip:active { transform: scale(0.96); }
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+@media (min-width: 600px) {
+  .theme-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.theme-card {
+  border: 2px solid var(--border);
+  border-radius: 13px;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  background: var(--card2);
+  transition: border-color 0.2s, transform 0.14s;
+}
+.theme-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(230,191,86,0.25); }
+.theme-dots { display: flex; justify-content: center; gap: 6px; margin-bottom: 6px; }
+.theme-dot { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); }
+
+.service-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 10px;
+  transition: opacity 0.2s;
+}
+.service-card.inactive { opacity: 0.58; border-style: dashed; }
+
+.order-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 11px;
+}
+.order-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+  font-size: 0.83rem;
+  margin: 10px 0;
+  padding: 10px;
+  background: var(--card2);
+  border-radius: 12px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  background: var(--card2);
+  flex-shrink: 0;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+</style>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+<div id="toast" class="toast"></div>
+
+<div id="authScreen" class="auth-screen">
+  <div class="auth-box">
+    <div class="brand-logo" style="width:62px;height:62px;font-size:1.45rem;margin:0 auto 12px;">S.T</div>
+    <h2 style="margin:0 0 6px;color:var(--accent);font-size:1.25rem;" id="gateBrand">بوابة الشركاء والمسوقين</h2>
+    <p class="text-muted" style="margin:0 0 12px;" id="gateSub">سكاي تايتن للسفر • نظام عمولة 20% من صافي ربح كل مسافر</p>
+    <div class="prayer-bar" id="gatePrayer" style="font-size:0.82rem;margin-bottom:16px;"></div>
+
+    <div id="cloudLoginArea">
+      <button class="btn btn-google" onclick="loginPartnerGoogle()">
+        <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+        فتح حساب / تسجيل الدخول عبر جوجل
+      </button>
+      <p class="text-muted mt-12" style="font-size:0.78rem;">سجّل بحساب جوجل في ثانية واحدة لإرسال طلبات عملائك ومتابعة عمولاتك لحظياً.</p>
+    </div>
+
+    <div id="demoLoginArea" class="hidden">
+      <div class="badge badge-new mb-12" style="padding:7px 12px;">⚡ وضع المعاينة التجريبي</div>
+      <p class="text-muted mb-12" style="font-size:0.82rem;">لم يتم ربط مفاتيح Firebase بعد. يمكنك معاينة تجربة المسوّق الآن.</p>
+      <button class="btn btn-gold w-full" onclick="enterDemoPartner()">🚀 دخول كبوابة مسوّق (تجريبي)</button>
+    </div>
+
+    <div id="authError" class="text-red mt-12 hidden" style="font-size:0.84rem;font-weight:700;"></div>
+
+    <div class="divider"></div>
+    <div style="font-size:0.78rem;color:var(--muted);margin-bottom:8px;">🌐 منصاتنا الرسمية</div>
+    <div id="gateSocialLinks" class="social-grid flex-center"></div>
+  </div>
+</div>
+
+<div id="demoBanner" class="demo-banner hidden">
+  <span>⚡ <b>وضع المعاينة المحلي:</b> أضف نفس مفاتيح Firebase في أعلى الملفين لتصل الطلبات تلقائياً إلى لوحة المدير.</span>
+  <button class="btn btn-sm btn-dark" onclick="hideDemoBanner()">إخفاء</button>
+</div>
+
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand-box">
+      <div class="brand-logo">S.T</div>
+      <div style="min-width:0;">
+        <div class="brand-title" id="hdrBrand">بوابة الشركاء والمسوقين</div>
+        <div class="brand-sub" id="hdrSub">سكاي تايتن للسفر • سكاي تورز</div>
+      </div>
+    </div>
+    <div class="flex gap-8" style="align-items:center;">
+      <span class="badge badge-gold" id="hdrCommissionBadge">عمولتك: 20%</span>
+      <button class="icon-btn" title="خروج" onclick="logoutPartner()">🚪</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="prayer-bar" id="mainPrayer"></div>
+
+  <div id="suspendedAlert" class="card hidden" style="border-color:var(--red);background:var(--red-bg);text-align:center;">
+    <b class="text-red">⛔ حسابك موقوف مؤقتاً من قبل الإدارة. تواصل معنا عبر واتساب لمراجعة الحساب.</b>
+  </div>
+
+  <section id="tab-catalog" class="tab-sec">
+    <div class="card">
+      <h3 class="card-title">🌐 منصاتنا الرسمية</h3>
+      <div id="catalogSocialLinks" class="social-grid"></div>
+    </div>
+
+    <div class="flex-between mb-8 flex-wrap">
+      <h3 style="margin:0;color:var(--accent);">🛍️ الخدمات المتاحة حالياً</h3>
+      <button class="btn btn-gold btn-sm" onclick="switchTab('submit')">➕ إرسال طلب زبون</button>
+    </div>
+
+    <div class="pills-row" id="catFilterPills"></div>
+    <div id="catalogList"></div>
+  </section>
+
+  <section id="tab-submit" class="tab-sec hidden">
+    <div class="card">
+      <h3 class="card-title">📤 إرسال طلب زبون جديد للإدارة</h3>
+      <p class="text-muted mb-12">املأ بيانات العميل بدقة واضغط إرسال؛ سيصل الطلب فوراً إلى شاشة الإدارة لمتابعته وتنفيذه.</p>
+
+      <div class="form-grid cols-2">
+        <div class="field" style="grid-column:1/-1;">
+          <label>اختر الخدمة المطلوبة *</label>
+          <select id="ordService" class="input" onchange="onSelectOrderService()"></select>
+        </div>
+        <div class="field">
+          <label>اسم العميل الكامل *</label>
+          <input id="ordClientName" class="input" placeholder="الاسم كما في الجواز" />
+        </div>
+        <div class="field">
+          <label>رقم هاتف / واتساب العميل *</label>
+          <input id="ordClientPhone" class="input" placeholder="مع رمز الدولة مثل 963..." />
+        </div>
+        <div class="field">
+          <label>الجنسية *</label>
+          <input id="ordNationality" class="input" value="سوري" />
+        </div>
+        <div class="field">
+          <label>التاريخ المتوقع / الوجهة</label>
+          <input id="ordTravelDate" class="input" placeholder="مثال: 2026-12-20 أو دمشق - دبي" />
+        </div>
+        <div class="field" style="grid-column:1/-1;">
+          <label>السعر المتفق عليه مع العميل ($)</label>
+          <input id="ordSalePrice" type="number" class="input" placeholder="أدخل السعر بالدولار" />
+        </div>
+        <div class="field" style="grid-column:1/-1;">
+          <label>ملاحظات وتفاصيل إضافية</label>
+          <textarea id="ordNotes" class="input" placeholder="مثال: الجواز ساري، عدد المسافرين، طلبات خاصة..."></textarea>
+        </div>
+      </div>
+
+      <button id="btnSubmitOrder" class="btn btn-gold w-full mt-16" onclick="submitPartnerOrder()">🚀 إرسال الطلب للإدارة فوراً</button>
+
+      <div id="postSubmitBox" class="card hidden mt-12" style="background:var(--green-bg);border-color:var(--green);margin-bottom:0;">
+        <div style="font-weight:800;color:var(--green);margin-bottom:6px;">✅ تم إرسال الطلب بنجاح إلى لوحة الإدارة!</div>
+        <p class="text-muted mb-8" style="font-size:0.82rem;">إذا كان لديك صورة جواز السفر للعميل، يمكنك إرسالها الآن مباشرة إلى واتساب الإدارة بضغطة زر:</p>
+        <a id="postSubmitWaLink" class="btn btn-wa w-full btn-sm" target="_blank">📎 إرسال صورة الجواز للإدارة عبر واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-myorders" class="tab-sec hidden">
+    <div class="flex-between mb-12">
+      <h3 style="margin:0;color:var(--accent);">📋 طلباتي وحالتها المباشرة</h3>
+      <span class="badge badge-gold" id="myOrdersCount">0 طلب</span>
+    </div>
+    <div id="myOrdersList"></div>
+  </section>
+
+  <section id="tab-account" class="tab-sec hidden">
+    <div class="card">
+      <div class="flex gap-12" style="align-items:center;">
+        <div id="accAvatarWrap"><div class="avatar flex-center">👤</div></div>
+        <div>
+          <div style="font-weight:800;font-size:1.05rem;" id="accName">-</div>
+          <div class="text-muted" id="accEmail">-</div>
+          <span class="badge badge-gold mt-8" id="accRateBadge">عمولة 20% من صافي الربح</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">💰 إجمالي عمولاتي المؤكدة</span>
+        <span class="kpi-val text-green" id="pKpiEarned">$0</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">✅ المستلم سابقاً</span>
+        <span class="kpi-val" id="pKpiPaid">$0</span>
+      </div>
+      <div class="kpi-card" style="grid-column:1/-1;">
+        <span class="kpi-label">⏳ الرصيد المتبقّي المستحق لي</span>
+        <span class="kpi-val text-accent" id="pKpiRemain">$0</span>
+        <span class="kpi-sub">التصفية عبر شام كاش أو Whish Money</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">💳 بيانات التواصل واستلام العمولات</h3>
+      <div class="form-grid">
+        <div class="field">
+          <label>رقم الواتساب الخاص بك</label>
+          <input id="pPhoneInput" class="input" placeholder="مثال: 9639... أو 961..." />
+        </div>
+        <div class="field">
+          <label>طريقة استلام العمولة المفضّلة</label>
+          <input id="pPayoutInput" class="input" placeholder="مثال: شام كاش / Whish Money + الاسم والرقم" />
+        </div>
+      </div>
+      <button class="btn btn-gold w-full mt-12" onclick="saveMyProfile()">💾 حفظ بياناتي</button>
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">🔗 منصات سكاي تايتن الرسمية</h3>
+      <div id="accountSocialLinks" class="social-grid"></div>
+    </div>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-tab="catalog" onclick="switchTab('catalog')"><span class="nav-ic">🛍️</span><span>الخدمات</span></button>
+  <button class="nav-item" data-tab="submit" onclick="switchTab('submit')"><span class="nav-ic">➕</span><span>طلب جديد</span></button>
+  <button class="nav-item" data-tab="myorders" onclick="switchTab('myorders')"><span class="nav-ic">📋</span><span>طلباتي</span></button>
+  <button class="nav-item" data-tab="account" onclick="switchTab('account')"><span class="nav-ic">👤</span><span>حسابي</span></button>
+</nav>
+
+<script>
+/* =====================================================================
+   ⚙️ إعدادات الربط السحابي (Google Firebase) — نفس بيانات لوحة المدير
+   الصق نفس FIREBASE_CONFIG الموجود في لوحة المدير بالضبط
+   ===================================================================== */
+const FIREBASE_CONFIG = {
+  apiKey: "PUT_YOUR_API_KEY_HERE",
+  authDomain: "PUT_YOUR_PROJECT_ID.firebaseapp.com",
+  projectId: "PUT_YOUR_PROJECT_ID",
+  storageBucket: "PUT_YOUR_PROJECT_ID.firebasestorage.app",
+  messagingSenderId: "PUT_YOUR_SENDER_ID",
+  appId: "PUT_YOUR_APP_ID"
+};
+
+
+const THEME_PRESETS = {
+  burgundy: { name: "الملكي العنابي والذهبي", bg: "#110408", card: "#1f0a11", card2: "#2b0f18", accent: "#e6bf56", accent2: "#b88b26", text: "#fcf8f5", muted: "#ccb9c0" },
+  emerald:  { name: "الزمردي الفاخر",        bg: "#04120d", card: "#0a2219", card2: "#113226", accent: "#e6bf56", accent2: "#b88b26", text: "#f4fbf7", muted: "#a9cbbd" },
+  navy:     { name: "الكحلي التنفيذي",       bg: "#060d1a", card: "#0e1b33", card2: "#162747", accent: "#f0c966", accent2: "#c29228", text: "#f4f7fc", muted: "#aab8d0" },
+  obsidian: { name: "الأسود الألماسي",       bg: "#09090b", card: "#15151a", card2: "#202028", accent: "#d4af37", accent2: "#a6801d", text: "#fafafa", muted: "#b4b4c0" },
+  light:    { name: "النهاري الأنيق",        bg: "#f5f2eb", card: "#ffffff", card2: "#efeae0", accent: "#b8860b", accent2: "#8f6505", text: "#1b1416", muted: "#6b5c61" }
+};
+
+const DEFAULT_CONFIG = {
+  brandName: "سكاي تايتن للسفر | Sky Titan Travel",
+  brandSub: "سكاي تورز للعمرة والسياحة • Sky Tours",
+  prayer: "اللهم أسألك أن توفقني في كل خطوة أخطوها في هذا المشروع الجديد، واجعله فاتحة خير علي، واجعل التوفيق دربي",
+  adminWhatsapp: "96176684703",
+  waTemplate: "السلام عليكم مكتب {supplier} المحترم 🌸\nطلب حجز / خدمة جديد من {brand}:\n\n• الخدمة: {service}\n• اسم العميل: {clientName}\n• الجنسية: {nationality}\n• رقم التواصل: {clientPhone}\n• التاريخ / التفاصيل: {travelDate}\n• ملاحظات: {notes}\n\nيرجى تأكيد الاستلام والبدء بالإجراءات مع الشكر 🙏",
+  theme: { preset: "burgundy", ...THEME_PRESETS.burgundy },
+  links: [
+    { id: "lnk_wa",  platform: "واتساب الإدارة", icon: "💬", url: "https://wa.me/96176684703", active: true },
+    { id: "lnk_ig",  platform: "إنستغرام سكاي تايتن", icon: "📸", url: "https://instagram.com/skytitan.travel", active: true },
+    { id: "lnk_fb",  platform: "فيسبوك", icon: "📘", url: "https://facebook.com", active: true },
+    { id: "lnk_tt",  platform: "تيك توك", icon: "🎵", url: "https://tiktok.com/@skndar_tshello7", active: true },
+    { id: "lnk_yt",  platform: "يوتيوب", icon: "▶️", url: "https://youtube.com", active: true }
+  ]
+};
+
+const DEFAULT_SERVICES = [
+  { id: "srv_umrah", title: "تأشيرة عمرة 3 أشهر (بدون كفيل)", category: "العمرة والجوامع", publicPrice: 0, description: "تأشيرة عمرة نظامية لمدة 3 أشهر بدون الحاجة لكفيل مع إمكانية تأمين الطيران ومتابعة كاملة.", active: true },
+  { id: "srv_entry_w", title: "دخول أسبوع بري (بدون سحب مستندات)", category: "الفيز والموافقات", publicPrice: 280, description: "دخول أسبوع بري بدون سحب مستندات مع سرعة إنجاز ومتابعة فورية.", active: true },
+  { id: "srv_entry_m", title: "دخول شهر بري (بدون سحب مستندات)", category: "الفيز والموافقات", publicPrice: 380, description: "دخول شهر بري بدون سحب مستندات.", active: true },
+  { id: "srv_ghana", title: "فيزا غانا (شهر / سفرة واحدة)", category: "الفيز والموافقات", publicPrice: 480, description: "فيزا غانا لمدة شهر سفرة واحدة مع متابعة كاملة للملف.", active: true },
+  { id: "srv_tanzania", title: "فيزا تنزانيا", category: "الفيز والموافقات", publicPrice: 450, description: "إصدار فيزا تنزانيا السياحية بأسرع وقت.", active: true },
+  { id: "srv_nigeria", title: "فيزا نيجيريا ستكرز من دمشق", category: "الفيز والموافقات", publicPrice: 400, description: "إنجاز فيزا نيجيريا ستكرز مباشرة من دمشق.", active: true },
+  { id: "srv_flight", title: "حجوزات تذاكر طيران ونقل بري", category: "الطيران والنقل", publicPrice: 0, description: "حجوزات طيران دولي ونقل مسافرين بين سوريا ولبنان بأفضل الأسعار.", active: true }
+];
+
+const DEFAULT_COSTS = {
+  srv_umrah: 0,
+  srv_entry_w: 235,
+  srv_entry_m: 325,
+  srv_ghana: 425,
+  srv_tanzania: 400,
+  srv_nigeria: 350,
+  srv_flight: 0
+};
+
+const DEFAULT_SUPPLIERS = [
+  { id: "sup_gabriel", name: "مكتب جبرائيل", phone: "96179004057", notes: "فيز وموافقات ودخول بري" },
+  { id: "sup_najma", name: "مكتب النجمة", phone: "", notes: "حجوزات وفيز" },
+  { id: "sup_moaz", name: "مكتب معاذ", phone: "", notes: "خدمات سفر وعمرة" }
+];
+
+const STATUS_MAP = {
+  new:              { label: "جديد • بانتظار المراجعة", cls: "badge-new",      icon: "🆕" },
+  sent_to_supplier: { label: "تم التحويل للمكتب",        cls: "badge-sent",     icon: "📤" },
+  in_progress:      { label: "قيد الإنجاز",              cls: "badge-progress", icon: "⏳" },
+  completed:        { label: "مكتمل",                    cls: "badge-done",     icon: "✅" },
+  cancelled:        { label: "ملغي",                     cls: "badge-cancel",   icon: "❌" }
+};
+
+function applyThemeObj(t) {
+  const th = { ...THEME_PRESETS.burgundy, ...(t || {}) };
+  const r = document.documentElement.style;
+  r.setProperty("--bg", th.bg);
+  r.setProperty("--card", th.card);
+  r.setProperty("--card2", th.card2);
+  r.setProperty("--accent", th.accent);
+  r.setProperty("--accent2", th.accent2 || th.accent);
+  r.setProperty("--text", th.text || "#fcf8f5");
+  r.setProperty("--muted", th.muted || "#ccb9c0");
+}
+
+function cleanPhone(p) {
+  return String(p || "").replace(/[^\d]/g, "");
+}
+
+function escHtml(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function fmtMoney(n) {
+  const num = Number(n) || 0;
+  return "$" + num.toLocaleString("en-US", { maximumFractionDigits: 2 });
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
+}
+
+function isFirebaseConfigured() {
+  return (
+    typeof FIREBASE_CONFIG === "object" &&
+    FIREBASE_CONFIG.apiKey &&
+    !String(FIREBASE_CONFIG.apiKey).includes("PUT_YOUR_") &&
+    FIREBASE_CONFIG.projectId &&
+    !String(FIREBASE_CONFIG.projectId).includes("PUT_YOUR_")
+  );
+}
+
+
+const pState = {
+  mode: isFirebaseConfigured() ? "cloud" : "demo",
+  user: null,
+  profile: { name: "مسوّق تجريبي", email: "marketer@example.com", phone: "", payoutInfo: "", commissionRate: 20, channel: "marketer", status: "active" },
+  config: JSON.parse(JSON.stringify(DEFAULT_CONFIG)),
+  services: [],
+  myOrders: [],
+  myPayouts: [],
+  catFilter: "all"
+};
+
+let db = null;
+let auth = null;
+let unsubs = [];
+
+function hideDemoBanner() {
+  document.getElementById("demoBanner").classList.add("hidden");
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  applyConfigToUI();
+
+  if (pState.mode === "cloud") {
+    try {
+      firebase.initializeApp(FIREBASE_CONFIG);
+      auth = firebase.auth();
+      db = firebase.firestore();
+
+      db.collection("config").doc("app").onSnapshot(doc => {
+        if (doc.exists) {
+          pState.config = { ...DEFAULT_CONFIG, ...doc.data() };
+          applyConfigToUI();
+        }
+      });
+
+      auth.getRedirectResult().catch(err => {
+        if (err && err.message) showAuthError("خطأ في تسجيل الدخول: " + err.message);
+      });
+
+      auth.onAuthStateChanged(async (user) => {
+        if (!user) {
+          stopPartnerListeners();
+          pState.user = null;
+          document.getElementById("authScreen").classList.remove("hidden");
+          return;
+        }
+        pState.user = user;
+        await ensureUserDoc(user);
+        document.getElementById("authScreen").classList.add("hidden");
+        startPartnerListeners(user.uid);
+      });
+    } catch (e) {
+      showAuthError("تعذّر الاتصال بالسحابة: " + e.message);
+    }
+  } else {
+    document.getElementById("cloudLoginArea").classList.add("hidden");
+    document.getElementById("demoLoginArea").classList.remove("hidden");
+    loadDemoForPartner();
+  }
+});
+
+function showAuthError(msg) {
+  const el = document.getElementById("authError");
+  el.textContent = msg;
+  el.classList.remove("hidden");
+}
+
+async function loginPartnerGoogle() {
+  document.getElementById("authError").classList.add("hidden");
+  const provider = new firebase.auth.GoogleAuthProvider();
+  provider.setCustomParameters({ prompt: "select_account" });
+  try {
+    await auth.signInWithPopup(provider);
+  } catch (err) {
+    if (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment") {
+      await auth.signInWithRedirect(provider);
+    } else {
+      showAuthError("تعذّر الدخول: " + (err.message || err.code));
+    }
+  }
+}
+
+async function ensureUserDoc(user) {
+  const ref = db.collection("users").doc(user.uid);
+  const snap = await ref.get();
+  if (!snap.exists) {
+    const newProfile = {
+      name: user.displayName || "شريك جديد",
+      email: user.email || "",
+      photoURL: user.photoURL || "",
+      phone: "",
+      payoutInfo: "",
+      role: "marketer",
+      channel: "marketer",
+      commissionRate: 20,
+      status: "active",
+      paidTotal: 0,
+      createdAt: Date.now()
+    };
+    await ref.set(newProfile);
+    pState.profile = newProfile;
+  } else {
+    pState.profile = snap.data();
+  }
+}
+
+function stopPartnerListeners() {
+  unsubs.forEach(u => { try { u(); } catch(e) {} });
+  unsubs = [];
+}
+
+function startPartnerListeners(uid) {
+  stopPartnerListeners();
+
+  unsubs.push(
+    db.collection("users").doc(uid).onSnapshot(doc => {
+      if (doc.exists) {
+        pState.profile = doc.data();
+        renderAccount();
+      }
+    })
+  );
+
+  unsubs.push(
+    db.collection("services").where("active", "==", true).onSnapshot(snap => {
+      pState.services = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      renderCatalog();
+      populateOrderServiceDropdown();
+    })
+  );
+
+  unsubs.push(
+    db.collection("orders").where("marketerUid", "==", uid).onSnapshot(snap => {
+      pState.myOrders = snap.docs.map(d => ({ id: d.id, ...d.data() }))
+        .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+      renderMyOrders();
+      renderAccount();
+    })
+  );
+
+  unsubs.push(
+    db.collection("payouts").where("marketerUid", "==", uid).onSnapshot(snap => {
+      pState.myPayouts = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+      renderAccount();
+    })
+  );
+}
+
+function loadDemoForPartner() {
+  const raw = localStorage.getItem("st_cloud_demo_v4");
+  if (raw) {
+    try {
+      const d = JSON.parse(raw);
+      pState.config = { ...DEFAULT_CONFIG, ...(d.config || {}) };
+      pState.services = (d.services || DEFAULT_SERVICES).filter(s => s.active);
+      pState.myOrders = (d.orders || []).filter(o => o.marketerUid === "demo_m1");
+      pState.myPayouts = (d.payouts || []).filter(p => p.marketerUid === "demo_m1");
+      const u = (d.users || []).find(x => x.uid === "demo_m1");
+      if (u) pState.profile = u;
+      applyConfigToUI();
+      return;
+    } catch(e) {}
+  }
+  pState.services = DEFAULT_SERVICES.filter(s => s.active);
+  applyConfigToUI();
+}
+
+function enterDemoPartner() {
+  loadDemoForPartner();
+  document.getElementById("authScreen").classList.add("hidden");
+  document.getElementById("demoBanner").classList.remove("hidden");
+  renderCatalog();
+  populateOrderServiceDropdown();
+  renderMyOrders();
+  renderAccount();
+  showToast("✅ أهلاً بك في معاينة بوابة المسوقين");
+}
+
+async function logoutPartner() {
+  if (!confirm("هل تريد تسجيل الخروج؟")) return;
+  if (pState.mode === "cloud" && auth) {
+    await auth.signOut();
+  } else {
+    document.getElementById("authScreen").classList.remove("hidden");
+  }
+}
+
+function switchTab(tab) {
+  document.querySelectorAll(".tab-sec").forEach(s => s.classList.add("hidden"));
+  const el = document.getElementById("tab-" + tab);
+  if (el) el.classList.remove("hidden");
+  document.querySelectorAll(".nav-item").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function applyConfigToUI() {
+  applyThemeObj(pState.config.theme);
+  document.getElementById("hdrBrand").textContent = "بوابة الشركاء • " + (pState.config.brandName || "سكاي تايتن").split("|")[0].trim();
+  document.getElementById("hdrSub").textContent = pState.config.brandSub || DEFAULT_CONFIG.brandSub;
+  document.getElementById("gateBrand").textContent = "بوابة الشركاء • " + (pState.config.brandName || "سكاي تايتن").split("|")[0].trim();
+  document.getElementById("gatePrayer").textContent = pState.config.prayer || DEFAULT_CONFIG.prayer;
+  document.getElementById("mainPrayer").textContent = pState.config.prayer || DEFAULT_CONFIG.prayer;
+  renderSocialLinks();
+}
+
+function renderSocialLinks() {
+  const activeLinks = (pState.config.links || []).filter(l => l.active !== false && l.url);
+  const html = activeLinks.length
+    ? activeLinks.map(l => `<a class="social-chip" href="${escHtml(l.url)}" target="_blank" rel="noopener">${escHtml(l.icon || "🔗")} ${escHtml(l.platform)}</a>`).join("")
+    : `<span class="text-muted">لم تُضف روابط بعد</span>`;
+  ["gateSocialLinks", "catalogSocialLinks", "accountSocialLinks"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = html;
+  });
+}
+
+function renderCatalog() {
+  const cats = ["all", ...Array.from(new Set(pState.services.map(s => s.category || "عام")))];
+  document.getElementById("catFilterPills").innerHTML = cats.map(c =>
+    `<button class="pill ${pState.catFilter === c ? "active" : ""}" onclick="setCatFilter('${escHtml(c)}')">${c === "all" ? "الكل" : escHtml(c)}</button>`
+  ).join("");
+
+  const list = pState.services.filter(s => pState.catFilter === "all" || (s.category || "عام") === pState.catFilter);
+  const wrap = document.getElementById("catalogList");
+  if (!list.length) {
+    wrap.innerHTML = `<div class="empty-state">لا توجد خدمات مفعّلة في هذا القسم حالياً.</div>`;
+    return;
+  }
+  wrap.innerHTML = list.map(s => `
+    <div class="service-card">
+      <div class="flex-between flex-wrap">
+        <div style="font-weight:800;font-size:1rem;">${escHtml(s.title)}</div>
+        <span class="badge badge-gold">${escHtml(s.category || "عام")}</span>
+      </div>
+      <p class="text-muted mt-8 mb-12">${escHtml(s.description || "")}</p>
+      <div class="flex-between flex-wrap">
+        <div style="font-weight:800;color:var(--accent);font-size:0.98rem;">
+          ${s.publicPrice ? "السعر: " + fmtMoney(s.publicPrice) : "السعر حسب التحديث اليومي"}
+        </div>
+        <button class="btn btn-gold btn-sm" onclick="startOrderWithService('${escHtml(s.id)}')">📤 إرسال طلب زبون</button>
+      </div>
+    </div>
+  `).join("");
+}
+
+function setCatFilter(c) {
+  pState.catFilter = c;
+  renderCatalog();
+}
+
+function populateOrderServiceDropdown() {
+  const sel = document.getElementById("ordService");
+  const cur = sel.value;
+  if (!pState.services.length) {
+    sel.innerHTML = `<option value="">لا توجد خدمات متاحة حالياً</option>`;
+    return;
+  }
+  sel.innerHTML = pState.services.map(s =>
+    `<option value="${escHtml(s.id)}">${escHtml(s.title)} ${s.publicPrice ? "(" + fmtMoney(s.publicPrice) + ")" : ""}</option>`
+  ).join("");
+  if (cur && pState.services.some(s => s.id === cur)) sel.value = cur;
+  onSelectOrderService();
+}
+
+function startOrderWithService(srvId) {
+  populateOrderServiceDropdown();
+  document.getElementById("ordService").value = srvId;
+  onSelectOrderService();
+  document.getElementById("postSubmitBox").classList.add("hidden");
+  switchTab("submit");
+}
+
+function onSelectOrderService() {
+  const srvId = document.getElementById("ordService").value;
+  const s = pState.services.find(x => x.id === srvId);
+  if (s && s.publicPrice) {
+    document.getElementById("ordSalePrice").value = s.publicPrice;
+  }
+}
+
+async function submitPartnerOrder() {
+  if (pState.profile.status === "suspended") {
+    return showToast("⛔ حسابك موقوف مؤقتاً من قبل الإدارة");
+  }
+  const srvId = document.getElementById("ordService").value;
+  const srv = pState.services.find(x => x.id === srvId);
+  const clientName = document.getElementById("ordClientName").value.trim();
+  const clientPhone = document.getElementById("ordClientPhone").value.trim();
+  const nationality = document.getElementById("ordNationality").value.trim();
+
+  if (!srv) return showToast("⚠️ اختر خدمة أولاً");
+  if (!clientName || !clientPhone) return showToast("⚠️ يرجى إدخال اسم العميل ورقم هاتفه");
+
+  const btn = document.getElementById("btnSubmitOrder");
+  btn.disabled = true;
+
+  const orderData = {
+    clientName,
+    clientPhone,
+    nationality: nationality || "غير محددة",
+    serviceId: srv.id,
+    serviceName: srv.title,
+    travelDate: document.getElementById("ordTravelDate").value.trim(),
+    salePrice: Number(document.getElementById("ordSalePrice").value) || 0,
+    notes: document.getElementById("ordNotes").value.trim(),
+    marketerUid: pState.mode === "cloud" ? pState.user.uid : "demo_m1",
+    marketerName: pState.profile.name || (pState.user ? pState.user.displayName : "مسوّق"),
+    marketerEmail: pState.profile.email || (pState.user ? pState.user.email : ""),
+    channel: pState.profile.channel || "marketer",
+    commissionRate: Number(pState.profile.commissionRate) || 20,
+    marketerCommission: 0,
+    status: "new",
+    createdAt: Date.now()
+  };
+
+  try {
+    const id = "ord_" + Date.now();
+    if (pState.mode === "cloud") {
+      await db.collection("orders").doc(id).set(orderData);
+    } else {
+      const raw = localStorage.getItem("st_cloud_demo_v4");
+      const d = raw ? JSON.parse(raw) : { config: DEFAULT_CONFIG, services: DEFAULT_SERVICES, costs: DEFAULT_COSTS, suppliers: DEFAULT_SUPPLIERS, orders: [], orderMeta: {}, users: [], payouts: [] };
+      d.orders = d.orders || [];
+      d.orders.unshift({ id, ...orderData });
+      localStorage.setItem("st_cloud_demo_v4", JSON.stringify(d));
+      pState.myOrders.unshift({ id, ...orderData });
+      renderMyOrders();
+    }
+
+    const adminWa = cleanPhone(pState.config.adminWhatsapp);
+    if (adminWa) {
+      const waMsg = `مرحباً إدارة سكاي تايتن ✈️\nأرسلت للتو طلب العميل (${clientName}) لخدمة (${srv.title}) عبر بوابة الشركاء، وسأرفق صورة الجواز هنا:`;
+      document.getElementById("postSubmitWaLink").href = "https://wa.me/" + adminWa + "?text=" + encodeURIComponent(waMsg);
+      document.getElementById("postSubmitBox").classList.remove("hidden");
+    }
+
+    document.getElementById("ordClientName").value = "";
+    document.getElementById("ordClientPhone").value = "";
+    document.getElementById("ordTravelDate").value = "";
+    document.getElementById("ordNotes").value = "";
+    showToast("🚀 تم إرسال الطلب للإدارة بنجاح!");
+  } catch (e) {
+    showToast("❌ حدث خطأ أثناء الإرسال: " + (e.message || e.code));
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function renderMyOrders() {
+  document.getElementById("myOrdersCount").textContent = pState.myOrders.length + " طلب";
+  const wrap = document.getElementById("myOrdersList");
+  if (!pState.myOrders.length) {
+    wrap.innerHTML = `<div class="empty-state">لم ترسل أي طلبات بعد.<br/>اضغط على «طلب جديد» لإرسال أول عميل لك!</div>`;
+    return;
+  }
+  wrap.innerHTML = pState.myOrders.map(o => {
+    const st = STATUS_MAP[o.status] || STATUS_MAP.new;
+    const dt = o.createdAt ? new Date(o.createdAt).toLocaleString("ar-LB", { dateStyle: "short", timeStyle: "short" }) : "";
+    return `
+      <div class="order-card">
+        <div class="flex-between flex-wrap">
+          <div>
+            <div style="font-weight:800;">${escHtml(o.clientName)}</div>
+            <div class="text-muted">${escHtml(o.serviceName)} • ${escHtml(dt)}</div>
+          </div>
+          <span class="badge ${st.cls}">${st.icon} ${st.label}</span>
+        </div>
+        <div class="order-meta">
+          <div>📞 العميل: <b>${escHtml(o.clientPhone || "-")}</b></div>
+          <div>🌍 الجنسية: <b>${escHtml(o.nationality || "-")}</b></div>
+          <div>💵 سعر البيع: <b>${fmtMoney(o.salePrice)}</b></div>
+          <div>💰 عمولتك المؤكدة: <b class="text-green">${Number(o.marketerCommission) > 0 ? fmtMoney(o.marketerCommission) : "بانتظار التأكيد"}</b></div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+function renderAccount() {
+  const pr = pState.profile || {};
+  const rate = Number(pr.commissionRate) || 20;
+  document.getElementById("hdrCommissionBadge").textContent = "عمولتك: " + rate + "%";
+  document.getElementById("accName").textContent = pr.name || "-";
+  document.getElementById("accEmail").textContent = pr.email || "-";
+  document.getElementById("accRateBadge").textContent = "عمولة " + rate + "% من صافي الربح";
+  if (pr.photoURL) {
+    document.getElementById("accAvatarWrap").innerHTML = `<img src="${escHtml(pr.photoURL)}" class="avatar" style="width:52px;height:52px;" alt="" />`;
+  }
+  document.getElementById("suspendedAlert").classList.toggle("hidden", pr.status !== "suspended");
+
+  const earned = pState.myOrders.filter(o => o.status !== "cancelled").reduce((a, o) => a + (Number(o.marketerCommission) || 0), 0);
+  const paid = pState.myPayouts.reduce((a, p) => a + (Number(p.amount) || 0), 0);
+  document.getElementById("pKpiEarned").textContent = fmtMoney(earned);
+  document.getElementById("pKpiPaid").textContent = fmtMoney(paid);
+  document.getElementById("pKpiRemain").textContent = fmtMoney(Math.max(0, earned - paid));
+
+  document.getElementById("pPhoneInput").value = pr.phone || "";
+  document.getElementById("pPayoutInput").value = pr.payoutInfo || "";
+}
+
+async function saveMyProfile() {
+  const upd = {
+    phone: document.getElementById("pPhoneInput").value.trim(),
+    payoutInfo: document.getElementById("pPayoutInput").value.trim()
+  };
+  if (pState.mode === "cloud") {
+    await db.collection("users").doc(pState.user.uid).update(upd);
+  } else {
+    Object.assign(pState.profile, upd);
+  }
+  showToast("✅ تم حفظ بيانات التواصل والاستلام بنجاح");
+}
+</script>
+</body>
+</html>
